@@ -1,0 +1,59 @@
+ticket_system/  (D:\class_Dssi\web_fullstack\django\ticket_system)
+|-- config/
+|   |-- __init__.py
+|   |-- asgi.py
+|   |-- settings.py
+|   |-- urls.py
+|   `-- wsgi.py
+|-- events/
+|   |-- migrations/
+|   |   |-- 0001_initial.py
+|   |   |-- 0002_category_event_description_event_category.py
+|   |   `-- __init__.py
+|   |-- templates/
+|   |   `-- events/
+|   |       |-- event_detail.html
+|   |       `-- event_list.html
+|   |-- __init__.py
+|   |-- admin.py
+|   |-- apps.py
+|   |-- models.py
+|   |-- tests.py
+|   |-- urls.py
+|   `-- views.py
+|-- orders/
+|   |-- migrations/
+|   |   |-- 0001_initial.py
+|   |   `-- __init__.py
+|   |-- templates/
+|   |   `-- orders/
+|   |       |-- order_form.html
+|   |       `-- order_success.html
+|   |-- __init__.py
+|   |-- admin.py
+|   |-- apps.py
+|   |-- forms.py
+|   |-- models.py
+|   |-- tests.py
+|   |-- urls.py
+|   `-- views.py
+|-- payments/
+|   |-- migrations/
+|   |   |-- 0001_initial.py
+|   |   `-- __init__.py
+|   |-- __init__.py
+|   |-- admin.py
+|   |-- apps.py
+|   |-- models.py
+|   |-- tests.py
+|   |-- urls.py
+|   `-- views.py
+|-- static/
+|   `-- css/
+|       `-- style.css
+|-- templates/
+|   `-- base.html
+|-- .gitignore
+|-- db.sqlite3
+|-- lab-answers.md
+`-- manage.py
